@@ -11,11 +11,13 @@ void menuInputTransaksi();
 
 void tipePelanggan();
 
-int pilihTipePelanggan();
+void pilihTipePelanggan();
 
 void inputPelangganCriwmet();
 
 void inputPelangganReguler();
+
+void pilihCriwmet();
 
 
 
@@ -73,35 +75,50 @@ void menuInputTransaksi() {
 }
 
 void tipePelanggan() {
-    printf("========================================\n");
+    printf("\n========================================\n");
     printf("        APLIKASI LAUNDRY CRIWMET\n");
     printf("       ---[ INPUT  TRANSAKSI ]---\n");
     printf("========================================\n");
     printf("Tipe Pelanggan:\n");
     printf("1. Criwmet\n");
     printf("2. Reguler\n");
+    printf("3. Kembali ke Menu Utama\n");
     printf("========================================\n");
-    printf("Pilih menu (1-2): ");
+    printf("Pilih menu (1-3): ");
 }
 
-int pilihTipePelanggan() {
+int jumlahInputPelanggan() {
+    int jumlahInput;
+
+    scanf("%d", jumlahInput);
+
+    return jumlahInput;
+}
+
+void pilihTipePelanggan() {
     int pilihan;
 
-    scanf("%d", pilihan);
+    scanf("%d", &pilihan);
 
-    if (pilihan < 1 || pilihan > 2) {
+    if (pilihan < 1 || pilihan > 3) {
         errorOpsi();
     } else if (pilihan == 1) {
         inputPelangganCriwmet();
     } else if (pilihan == 2) {
         inputPelangganReguler();
+    } else if (pilihan == 3) {
+        main();
     }
 }
 
 void inputPelangganCriwmet() {
-    
+    pilihCriwmet();
 }
 
 void inputPelangganReguler() {
-    
+
+}
+
+void pilihCriwmet() {
+
 }
